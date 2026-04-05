@@ -1,6 +1,8 @@
 # GolangProjects
 Проекты на языке Go
 
+# В папке golang:
+
 ## 1 лаба
 
 1. Реализовать функцию вычисления суммы положительных и сумму отрицательных элементов массива, переданного как параметр в эту функцию
@@ -88,7 +90,26 @@ go run client.go
 
 Система поддержки диалогов между клиентами — простейший чат. Сообщение, полученное сервером от одного из клиентов, тут же рассылается остальным участникам чата.
 
-go mod init 3t  
-go get github.com/gorilla/websocket  
-C:\golang\7lb\3t> go run server.go  
-go run client.go  
+go mod init 3t   
+go get github.com/gorilla/websocket   
+C:\golang\7lb\3t> go run server.go   
+go run client.go    
+
+# В папке CheckFiles:
+
+19. Написать программу определения больших файлов в файловой системе.
+Необходима сортировка по диапазонам размеров. (80 баллов). Дополнительный
+GUI или web клиент даст еще 20 баллов. 
+
+!дописать сортировку с большего ✔️
+!кликнуть на файл и открыть в проводнике винды. ✔️
+
+
+go mod init CheckFiles  
+go mod tidy    
+go get fyne.io/fyne/v2    
+gcc --version   
+go mod vendor   
+go run main.go          
+go build -o CheckFiles.exe main.go  
+
